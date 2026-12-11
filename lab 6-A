@@ -1,0 +1,11 @@
+validTrue = True
+while validTrue:
+    choice = input("Do you want to start or continue? (y/n): ")
+    if choice == "n":
+        validTrue = False
+    else:
+        def Count (sta,step,end):
+            while sta <= end:
+                print (sta)
+                sta += step
+        Count(int(input("Enter the starting value: ")),int(input("Enter the step value: ")),int(input("Enter the ending value: ")))
